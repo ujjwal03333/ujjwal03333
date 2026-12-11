@@ -16,6 +16,10 @@ I build LLM applications and the tooling around them, mostly in TypeScript (Next
 
 **[mcp-docs-search-server](https://github.com/ujjwal03333/mcp-docs-search-server)**: a remote MCP server with OAuth that gives AI clients read-only tools to search and read a folder of Markdown docs, with file and line citations. It's tested with unit tests and a real MCP client over an in-memory transport. Built on modelcontextprotocol/example-remote-server (MIT); my changes are listed in the repo.
 
+**[llm-prompt-evals](https://github.com/ujjwal03333/llm-prompt-evals)**: a small CLI that runs prompt test cases from a YAML file against any OpenAI-compatible model. Assertions are contains, regex, JSON schema and an optional LLM judge. It prints a pass/fail table, writes a JSON report and exits non-zero on failure so it can gate CI. An offline fake provider and mocked HTTP keep the tests free of API calls. Python, pytest, ruff.
+
+**[llm-structured-extract](https://github.com/ujjwal03333/llm-structured-extract)**: extracts invoice fields into validated Pydantic models through an OpenAI-compatible LLM. If validation fails, the errors go back to the model for up to two retries. It ships as a library and a small FastAPI endpoint. The included eval runs a fake provider over five fixtures, so it checks the pipeline, not model accuracy. Python, FastAPI, Pydantic, pytest, ruff.
+
 ## Forks I've contributed to
 
 **[vibe](https://github.com/ujjwal03333/vibe)**, a fork of [brijr/vibe](https://github.com/brijr/vibe): I added auth rate limiting, security headers (then fixed my own CSP, which broke hydration), account data deletion with tests, and a streaming AI SDK chat route tested against a mock model.
