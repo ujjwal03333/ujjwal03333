@@ -12,6 +12,10 @@ I build LLM applications and the tooling around them, mostly in TypeScript (Next
 
 **[ollama-pdf-rag-chat](https://github.com/ujjwal03333/ollama-pdf-rag-chat)**: chat with your own PDFs locally. Upload, per-page chunking, Ollama embeddings, hybrid search and answers that cite file and page under each reply. Built on jakobhoeg/nextjs-ollama-llm-ui (MIT); my changes are listed in the repo.
 
+**[langgraph-plan-execute-agent](https://github.com/ujjwal03333/langgraph-plan-execute-agent)**: a plan-and-execute agent on LangGraph. It plans a few steps, runs each one with tools (a safe calculator and search over local notes), then writes a cited answer. A tool-call budget across the run keeps it from looping. The graphs are tested offline against a scripted fake model. Built on langchain-ai/react-agent (MIT); my changes are listed in the repo.
+
+**[mcp-docs-search-server](https://github.com/ujjwal03333/mcp-docs-search-server)**: a remote MCP server with OAuth that gives AI clients read-only tools to search and read a folder of Markdown docs, with file and line citations. It's tested with unit tests and a real MCP client over an in-memory transport. Built on modelcontextprotocol/example-remote-server (MIT); my changes are listed in the repo.
+
 ## Forks I've contributed to
 
 **[vibe](https://github.com/ujjwal03333/vibe)**, a fork of [brijr/vibe](https://github.com/brijr/vibe): I added auth rate limiting, security headers (then fixed my own CSP, which broke hydration), account data deletion with tests, and a streaming AI SDK chat route tested against a mock model.
